@@ -9,7 +9,7 @@
 <br/>
 
 <img src="https://img.shields.io/badge/STATUS-ONLINE-00d4ff?style=flat-square&labelColor=0d1117" />
-<img src="https://komarev.com/ghpvc/?username=joaobrunomf&style=flat-square&color=00d4ff&label=PROFILE+VIEWS" />
+<img src="https://komarev.com/ghpvc/?username=joaobrunomf&base=200&style=flat-square&color=00d4ff&label=PROFILE+VIEWS" />
 
 </div>
 
